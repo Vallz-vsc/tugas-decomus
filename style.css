@@ -1,0 +1,130 @@
+/* = GUIDE TOUR STYLE = */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #d9a7c7, #fffcdc);
+    color: #222;
+    padding-top: 100px;
+}
+
+/* = NAVBAR = */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: transparent;
+    z-index: 1000;
+}
+
+.menu {
+    display: flex;
+    gap: 40px;
+}
+
+.menu a {
+    text-decoration: none;
+    font-size: 16px;
+    color: #222;
+}
+
+.menu a:hover {
+    color: red;
+}
+
+.guide-hero {
+    margin: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 80px;
+}
+
+
+.guide-left {
+    max-width: 520px;
+}
+
+.guide-badge {
+    color: red;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.guide-title {
+    font-size: 48px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.guide-subtitle {
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.guide-form {
+    display: flex;
+    gap: 15px;
+}
+
+.guide-form input {
+    width: 260px;
+    padding: 14px 16px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+}
+
+.guide-form button {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 14px 24px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.guide-form button:hover {
+    opacity: 0.9;
+}
+
+
+.guide-right img {
+    width: 320px;
+    height: 420px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 50%;
+    box-shadow:
+        0 0 12px rgba(255, 0, 0, 0.25),
+        0 0 28px rgba(255, 0, 0, 0.15);
+}
+
+
+@media (max-width: 992px) {
+    .guide-hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .guide-form {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .guide-right img {
+        width: 260px;
+        height: 340px;
+    }
+}
